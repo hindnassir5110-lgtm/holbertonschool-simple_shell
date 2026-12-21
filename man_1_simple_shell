@@ -1,0 +1,26 @@
+.TH SIMPLE_SHELL 1 "December 2026" "1.0" "Simple Shell Manual"
+.SH NAME
+hsh \- a simple UNIX command interpreter
+.SH SYNOPSIS
+.B ./hsh
+.SH DESCRIPTION
+hsh reads command lines from standard input and executes them.
+In interactive mode it displays the prompt "($) ".
+Commands may take arguments and are searched for in the PATH.
+.SH BUILT-INS
+.TP
+.B exit
+Exit the shell.
+.TP
+.B env
+Print the current environment.
+.SH EXIT STATUS
+hsh returns the exit status of the last executed command.
+.SH EXAMPLES
+.nf
+$ echo "/bin/ls" | ./hsh
+.fi
+.SH SEE ALSO
+.BR sh (1)
+.SH AUTHORS
+Abdullah Alqahtani and Hind Alotaibi
