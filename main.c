@@ -59,5 +59,5 @@ int main(int argc, char **argv)
 	if (n == -1 && isatty(STDIN_FILENO))
 		putchar('\n');
 	free(line);
-	return (status);
+		return (status);
 }
