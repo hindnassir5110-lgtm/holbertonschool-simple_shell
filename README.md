@@ -29,3 +29,21 @@ Non-interactive mode:
 - `main.c` - main loop and `env` built-in
 - `shell.c` - line parsing, PATH lookup and command execution
 - `shell.h` - prototypes
+
+## Examples
+
+Command with an argument:
+
+    ($) ls -l
+
+Unknown command:
+
+    $ echo "qwerty" | ./hsh
+    ./hsh: 1: qwerty: not found
+
+Press Ctrl+D to leave the shell.
+
+## Authors
+
+- Abdullah Alqahtani
+- Hind Alotaibi
