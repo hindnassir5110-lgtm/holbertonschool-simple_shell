@@ -14,6 +14,7 @@ char **split_line(char *line);
 char *get_path_env(void);
 char *find_path(char *cmd);
 int execute(char **args, char *prog, int count);
+int execute(char **args, char *prog, int count);
 void print_env(void);
 
 #endif
